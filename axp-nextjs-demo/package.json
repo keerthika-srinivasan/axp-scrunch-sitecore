@@ -1,0 +1,23 @@
+{
+  "name": "axp-nextjs-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference implementation of an AXP-style agent detection and adaptive rendering pattern in Next.js, mapped to a Sitecore content model.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:agents": "node scripts/test-agents.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "@types/node": "20.14.15",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0"
+  }
+}
